@@ -1,0 +1,17 @@
+export const wordsList = {
+  carro: ["Motor", "Porta", "Capô", "Pneu", "Antena"],
+  fruta: ["Banana", "Maçã", "Pêra", "Mamão", "Laranja"],
+  corpo: ["Braço", "Perna", "Cérebro", "Pescoço", "Olhos"],
+  computador: ["Mouse", "Teclado", "Monitor", "Gabinete"],
+  programação: ["Linguagem", "Framework", "JavaScript", "React"],
+  alimento: ["Arroz", "Feijão", "Carne", "Leite", "Ovo"],
+  bebida: ["Refrigerante", "Suco", "Água", "Cerveja", "Vinho"],
+  país: ["Brasil", "Argentina", "França", "Espanha", "Portugal"],
+  cidade: ["São Paulo", "Rio de Janeiro", "Salvador", "Curitiba"],
+  esporte: ["Futebol", "Basquete", "Vôlei", "Tênis", "Natação"],
+  instrumento: ["Guitarra", "Piano", "Violão", "Bateria", "Saxofone"],
+  móvel: ["Sofá", "Cama", "Mesa", "Cadeira", "Armário"],
+  vestuário: ["Camisa", "Calça", "Vestido", "Saia", "Jaqueta"],
+  animal: ["Cachorro", "Gato", "Elefante", "Leão", "Tigre"],
+  cor: ["Vermelho", "Azul", "Verde", "Amarelo", "Preto"],
+};
