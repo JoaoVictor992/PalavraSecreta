@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+Palavra Secreta<br><br>
+Sobre o jogo:<br><br>
+Palavra Secreta é um jogo web interativo desenvolvido com React, onde o objetivo é descobrir uma palavra secreta por meio de tentativas e dicas. O projeto foi criado com Create React App e é ideal para aprender e aplicar conceitos de desenvolvimento front-end, como componentização, gerenciamento de estado e interatividade em React.<br>
+<br>
+Sobre o Projeto:
+ 
+Palavra Secreta é um jogo de adivinhação de palavras, inspirado em jogos como Termo ou Forca. O jogador insere palavras e recebe feedback sobre quais letras estão corretas, na posição certa ou errada, até descobrir a palavra secreta. O projeto inclui componentes como a interface do jogo (Game) e uma tela de fim de jogo (GameOver), proporcionando uma experiência dinâmica e divertida.<br>
+Tecnologias Utilizadas
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React: Biblioteca JavaScript para construção de interfaces de usuário.
+Create React App: Ferramenta para inicialização e configuração do projeto.
+JavaScript (ES6+): Para lógica do jogo.
+CSS: Para estilização da interface.
+Node.js: Para execução do ambiente de desenvolvimento.
 
-## Available Scripts
+ Pré-requisitos
+Antes de começar, certifique-se de ter instalado:
 
-In the project directory, you can run:
+Node.js (versão 16 ou superior recomendada)
+npm (geralmente incluído com o Node.js)
+Um editor de código, como Visual Studio Code
 
-### `npm start`
+ Instalação
+Siga os passos abaixo para configurar o projeto localmente:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Clone o repositório:
+git clone https://github.com/JoaoVictor992/PalavraSecreta.git
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+Acesse o diretório do projeto:
+cd PalavraSecreta
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+Instale as dependências:
+npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Inicie o servidor de desenvolvimento:
+npm start
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+A aplicação será executada em modo de desenvolvimento e estará disponível em http://localhost:3000. A página será recarregada automaticamente ao fazer alterações no código.
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+ Scripts Disponíveis
+No diretório do projeto, você pode executar os seguintes comandos:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Iniciar o projeto:
+npm start
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Executa a aplicação em modo de desenvolvimento.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Executar testes:
+npm test
 
-## Learn More
+Inicia o executor de testes no modo interativo.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Construir para produção:
+npm run build
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Gera uma versão otimizada da aplicação na pasta build.
 
-### Code Splitting
+Ejetar o Create React App:
+npm run eject
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Nota: Essa é uma operação irreversível. Use apenas se precisar personalizar as configurações do Webpack, Babel, etc.
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+ Como Jogar
 
-### Making a Progressive Web App
+Acesse a aplicação em http://localhost:3000 após iniciar o servidor.
+Insira uma palavra de tamanho definido (ex.: 5 letras) no campo de entrada.
+Receba feedback sobre as letras:
+Verde: Letra correta na posição correta.
+Amarelo: Letra correta, mas na posição errada.
+Cinza: Letra não está na palavra secreta.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+Continue tentando até descobrir a palavra ou atingir o limite de tentativas.
+Ao final, a tela de GameOver mostrará o resultado e permitirá reiniciar o jogo.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+ Deploy
+Para implantar a aplicação, siga as instruções na documentação do Create React App sobre deploy. Após executar npm run build, você pode hospedar a pasta build em serviços como GitHub Pages, Netlify ou Vercel.
+ Documentação Adicional
+Para mais informações sobre o Create React App e React, consulte:
 
-### Deployment
+Documentação do Create React App
+Documentação do React
+Divisão de Código
+Análise do Tamanho do Bundle
+Progressive Web App
+Solução de Problemas com npm run build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Este projeto é um teste e um treino para minhas habilidades
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Contribuições são bem-vindas!
